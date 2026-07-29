@@ -1,0 +1,122 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+div{
+    background: white;
+    width: 700px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+} */
+
+
+/* Input Design */
+/* input, select{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+input:focus,
+select:focus{
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102,126,234,0.5);
+}
+ */
+
+/* Button */
+/* button{
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+button:hover{
+    background: #4b5ed7;
+    transform: scale(1.05);
+} */
+
+
+/* Table */
+
+/* table{
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+th{
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+
+td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+
+tr:hover{
+    background: #f5f5f5;
+} */
+
+
+/* Delete Button */
+/* td button{
+    background: #ff4d4d;
+    padding: 8px 15px;
+}
+
+
+td button:hover{
+    background: #d93636;
+}
+ */
+
+/* Animation */
+/* div{
+    animation: popup 0.5s ease;
+}
+
+
+@keyframes popup{
+    from{
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+} */
